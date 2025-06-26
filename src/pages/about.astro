@@ -1,0 +1,102 @@
+---
+import H1 from "../components/h1.astro";
+import InfoLayout from "../layouts/InfoLayout.astro";
+---
+
+<InfoLayout>
+     <div
+          class="p-4 sm:pt-8 sm:px-12 pb-20 min-h-dvh flex flex-col justify-between gap-32"
+     >
+          <div class="space-y-4 sm:space-y-8">
+               <H1> Gustavo Monteiro </H1>
+               <p
+                    class="max-w-screen text-lg xl:text-2xl text-zinc-500 text-balance"
+               >
+                    <a
+                         href="https://www.linkedin.com/in/gustavo-monteiro-727450210/?locale=pt_BR"
+                         target="_blank"
+                         class="underline underline-offset-4 decoration-zinc-400 hover:text-zinc-50 hover:decoration-zinc-200"
+                    >
+                    Desenvolvedor Full-Stack
+                    </a>
+                    com sólida experiência em todo o ciclo de desenvolvimento de software, 
+                    desde a prototipagem e levantamento de requisitos até a implementação e entrega de aplicações escaláveis em produção. 
+                    Sempre seguindo boas práticas de arquitetura(TDD, DDD, Clean, Microserviços, Serverless, Client-Server Side), testes (CI/CD, unitários e interface) e metodologias ágeis (Scrum/Kanban).
+                    <br /> 
+                    <br/>
+                    Com formação em Análise e Desenvolvimento de Sistemas na Faculdade
+                    de Tecnologia SENAI, nota máxima no MEC, certificações e cursos em plataformas
+                    nuvem como AWS e GCP e por instituições como SENAI, DIO, IFMG e Rocketseat,
+                    busco contribuir com times que valorizam qualidade, boa comunicação
+                    e evolução contínua.
+               </p>
+          </div>
+
+          <div class="flex flex-col lg:flex-row gap-8 text-base sm:text-lg">
+               <div>
+                    <h2
+                         class="px-4 text-zinc-400 underline underline-offset-4 decoration-zinc-500"
+                    >
+                         Tecnologias
+                    </h2>
+                    <ul class="px-4 text-zinc-400 list-disc list-outside">
+                         <li>Typescript</li>
+                         <li>Javascript(ES6+)</li>
+                         <li>Python</li>
+                         <li>C#/.NET</li>
+                         <li>Kotlin/Java</li>
+                         <li>PostgreSQL, MySQL e MongoDB</li>
+                    </ul>
+               </div>
+
+               <div>
+                    <h2
+                         class="px-4 text-zinc-400 underline underline-offset-4 decoration-zinc-500"
+                    >
+                         Backend
+                    </h2>
+                    <ul class="px-4 text-zinc-400 list-disc list-outside">
+                         <li>Node.js com NestJS e Express.js</li>
+                         <li>FastAPI, Flask e Django</li>
+                         <li>ASP.NET</li>
+                         <li>Spring Boot</li>
+                         <li>APIs REST/WebSocket</li>
+                    </ul>
+               </div>
+
+               <div>
+                    <h2
+                         class="px-4 text-zinc-400 underline underline-offset-4 decoration-zinc-500"
+                    >
+                         Frontend
+                    </h2>
+                    <ul class="px-4 text-zinc-400 list-disc list-outside">
+                         <li>HTML, CSS, SaSS e Bootstrap</li>
+                         <li>React e Tailwind</li>
+                         <li>Next.js(com SEO e SSR)</li>
+                         <li>Vue.js</li>
+                         <li>Astro.js</li>
+                         <li>Context, Redux, Zustand e Vuex</li>
+                    </ul>
+               </div>
+
+               <div>
+                    <h2
+                         class="px-4 text-zinc-400 underline underline-offset-4 decoration-zinc-500"
+                    >
+                         Ferramentas
+                    </h2>
+                    <ul class="px-4 text-zinc-400 list-disc list-outside">
+                         <li>Git e Azure DevOps</li>
+                         <li>Scrum e Kanbam</li>
+                         <li>Github Actions, Docker e Kubernetes</li>
+                         <li>Cypress, Selenium e Jest</li>
+                         <li>Figma e Storybook</li>
+                         <li>Swagger e Insomnia</li>
+                         <li>AWS e GCP</li>
+                    </ul>
+               </div>
+
+          </div>
+     </div>
+</InfoLayout>

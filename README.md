@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nikola Tesla Portfolio
+Nikola Tesla Portfolio is an Astro template built with of course Astro 5.7, React 19 and TailwindCSS 4
+
+![Nikola Tesla Astro Portfolio](/public/social-image.jpg "Nikola Tesla Portfolio")
 
 ## Getting Started
-
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Clone Repository
+```sh
+git clone https://github.com/iann-mathaiya/nikola-tesla.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Install Dependencies
+```sh
+pnpm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Development
+```sh
+pnpm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Build
+```sh
+pnpm run build
+```
 
-## Learn More
+Preview
+```sh
+pnpm run preview
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Inside of your Astro project, you'll see the following folders and files:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```text
+/
+├── public/
+│   └── favicon.svg
+│   └── social-image.svg
+├── src/
+│   ├── actions/
+│   │   └── # Astro server actions
+│   ├── assets/
+│   │   └── # Images that are transformed, optimized and bundled by Astro 
+│   ├── components/
+│   │   └── # Astro and React components
+│   ├── layouts/
+│   │   └── RootLayout.astro
+│   └── pages/
+│   │   └── blog/
+│   │   │   └── index.astro
+│   │   │   └── [...slug].astro
+│   │   └── about.astro
+│   │   └── contact.astro
+│   │   └── index.astro
+│   │   └── projects.astro
+│   └── styles/
+│   │   └── global.css
+└── .gitignore
+└── astro.config.mjs
+└── package.json
+└── tsconfig.json
+```
 
-## Deploy on Vercel
+## Deployment
+The site is configured for deployment on Vercel, but with slight modifications it can be deployed to any hosting service.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## License
+This project is licensed under the MIT License - see the LICENSE file for details.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## ⛔️ Changes
+The template also uses [React Paper Shaders](https://github.com/paper-design/shaders). 
+The Paper Team will be publishing [breaking changes](https://github.com/paper-design/shaders?tab=readme-ov-file#getting-started) to the Shaders library under 0.0.x versioning so check back to get updates when they release Paper Shaders v1.

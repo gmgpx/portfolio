@@ -1,0 +1,214 @@
+---
+import { Image } from "astro:assets";
+import H1 from "../components/h1.astro";
+import InfoLayout from "../layouts/InfoLayout.astro";
+
+import lookerImg from "../assets/projects/looker.png";
+import streamlitImg from "../assets/projects/streamlit.png";
+import evolveImg from "../assets/projects/evolve.png";
+import estoreImg from "../assets/projects/estore.jpg";
+import ewatchImg from "../assets/projects/ewatch.jpg";
+import waterSafeImg from "../assets/projects/water-safe.png";
+import tagImg from "../assets/projects/tag.jpg";
+import ibikeImg from "../assets/projects/ibike.png";
+import petbuddyImg from "../assets/projects/petbuddy.png";
+import atemporalImg from "../assets/projects/atemporal.jpeg";
+import ExternalLink from "../components/external-link.astro";
+
+const projects = [
+     {
+          title: "Painel de Monitoramento (Looker)",
+          description:
+               "Monitoramento de serviços e colaboradores do ambiente nuvem do cliente. Com Looker Studio do Google Cloud Platform (GCP), conseguimos através de dashboards, tabelas e filtros, visualizar em tempo real métricas como desempenho de serviços e utilização de recursos.",
+          image: lookerImg,
+          tags: [
+               "Google Cloud Plataform",
+               "Looker Studio",
+               "Big Query",
+               "Cloud Functions",
+          ],
+     },
+     {
+          title: "Tipificação Manual de Documentos",
+          description:
+               "Aplicação para tipificação manual de documentos, onde o usuário pode carregar imagens, definir manualmente o tipo, modelo e versão dos documentos e, posteriormente, comparar resultados com a predição do modelo de documentoscopia da empresa.",
+          image: streamlitImg,
+          tags: ["Python", "Streamlit", "Documentoscopia", "Azure DevOps"],
+     },
+     {
+          title: "Evolve.br",
+          description:
+               "Landing page para evolve.br, empresa especializada em sistemas sob demanda, oferecendo soluções personalizadas às necessidades de cada cliente.",
+          image: evolveImg,
+          tags: [
+               "React",
+               "TailwindCSS",
+               "Next.js",
+               "SEO",
+               "SSR",
+               "UI/UX",
+               "Framer-Motion",
+          ],
+          demo: "https://evolvebrasil.com",
+     },
+     {
+          title: "eStore",
+          description:
+               "Aplicação desktop para controle de estoque, gestão financeira e fluxo de caixa. Também inclui um sistema de vendas integrado, com emissão de pedidos e leitor infravermelho para mais eficiência. Além disso, monitoramento em tempo real: lucro, movimentações e desempenho dos produtos.",
+          image: estoreImg,
+          tags: [
+               "Figma",
+               "Github",
+               "ShellScripts",
+               "Python",
+               "Streamlit",
+               "Desktop",
+               "Integração",
+          ],
+     },
+     {
+          title: "eWatch",
+          description:
+               "Monitoramento em tempo real, visão completa da operação, de ponta a ponta. Integrado à nossa aplicação desktop de controle de estoque, vendas e gestão de caixa. Permite acompanhar tudo, de qualquer lugar, proporcionando dados precisos para decisões ainda mais precisas.",
+          image: ewatchImg,
+          tags: [
+               "Figma",
+               "React",
+               "Next.js",
+               "Integração",
+               "Autenticação",
+               "WebSocket",
+          ],
+     },
+     {
+          title: "Aqua Air",
+          description:
+               "Projeto ambiental voltado para comunidade com objetivo de monitorar a drenagem do ar-condicionado, com dashboards e métricas para acompanhar a coleta e reutilização da água na irrigação das plantas da faculdade.",
+          image: waterSafeImg,
+          tags: [
+               "Figma",
+               "Planner",
+               "React",
+               "Next.js",
+               "Axios",
+               "C#",
+               "ASP.NET",
+          ],
+          github: "https://github.com/KauanIzidoro/watersafer-monitoring",
+     },
+     {
+          title: "Tag System",
+          description:
+               "Sistema de controle de acesso a salas e locais com ESP32 e RFID, integrado a uma aplicação Web para leitura de RFID, autenticação e registro de eventos em tempo real.",
+          image: tagImg,
+          tags: [
+               "Github",
+               "React",
+               "Next.js",
+               "C#",
+               "ASP.NET",
+               "C/C++",
+               "ESP32",
+          ],
+          github: "https://github.com/SL-Squad442/tag_system",
+     },
+     {
+          title: "iBike",
+          description:
+               "Aplicativo para busca de anúncios recomendados para motos, simulando API com JSON-Server. A interface permite uma navegação fluida entre principais anúncios, marcas e avaliações.",
+          image: ibikeImg,
+          tags: [
+               "Figma",
+               "React Native",
+               "JSON-Server",
+               "Android Studio",
+               "Mobile",
+          ],
+          github: "https://github.com/gmgpx/iBike",
+     },
+     {
+          title: "PetBuddy",
+          description:
+               "Landing page modelo para PetShop's, desenvolvida com Next.js para otimizar performance e SEO. Com uma responsividade fluida em todos os dispositivos.",
+          image: petbuddyImg,
+          tags: ["React", "TailwindCSS", "Shadcn/ui", "AoS", "Responsividade"],
+          github: "https://github.com/gmgpx/landing_page_petbuddy",
+          demo: "https://petbuddy-gmgpx.netlify.app",
+     },
+     {
+          title: "Atemporal",
+          description:
+               "Jogo em Java focado no desenvolvimento de habilidades em POO, metodologia SCRUM, trabalho colaborativo, documentação e versionamento de código, proporcionando uma experiência prática e didática.",
+          image: atemporalImg,
+          tags: [
+               "Java 8",
+               "JavaFX",
+               "CSS",
+               "Git",
+               "Scrum",
+               "POO",
+               "Documentação",
+          ],
+          github: "https://github.com/gmgpx/Atemporal_java_game",
+     },
+];
+---
+
+<InfoLayout>
+     <div class="p-4 sm:pt-8 sm:px-12 pb-20 min-h-dvh">
+          <H1> Projetos </H1>
+
+          <ul
+               class="mt-4 sm:mt-12 grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-16 sm:gap-8"
+          >
+               {
+                    projects.map((project) => (
+                         <li class="bg-zinc-900 rounded-lg overflow-hidden shadow-lg flex flex-col">
+                              <Image
+                                   src={project.image}
+                                   alt={project.title}
+                                   class="aspect-[1/1.33] object-center object-cover w-full"
+                              />
+                              <div class="flex flex-col justify-between flex-1 p-4 gap-2">
+                                   <div>
+                                        <h2 class="text-base text-zinc-100 font-semibold">
+                                             {project.title}
+                                        </h2>
+                                        <p class="text-sm text-zinc-400">
+                                             {project.description}
+                                        </p>
+
+                                        <ul class="flex flex-wrap gap-2 mt-2">
+                                             {project.tags.map((tag) => (
+                                                  <li class="text-xs bg-zinc-800 text-zinc-300 px-2 py-1 rounded">
+                                                       {tag}
+                                                  </li>
+                                             ))}
+                                        </ul>
+                                   </div>
+
+                                   <div class="mt-4 flex gap-3 flex-wrap">
+                                        {project.github && (
+                                             <ExternalLink
+                                                  href={project.github}
+                                             >
+                                                  <span class="text-xs text-zinc-200 hover:text-zinc-300 py-1">
+                                                       GitHub
+                                                  </span>
+                                             </ExternalLink>
+                                        )}
+                                        {project.demo && (
+                                             <ExternalLink href={project.demo}>
+                                                  <span class="text-xs font-semibold text-zinc-200 hover:text-zinc-300 py-1">
+                                                       Visualização
+                                                  </span>
+                                             </ExternalLink>
+                                        )}
+                                   </div>
+                              </div>
+                         </li>
+                    ))
+               }
+          </ul>
+     </div>
+</InfoLayout>
